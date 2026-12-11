@@ -2,7 +2,7 @@
 
 **Robotics MSc student at Aalto University, Finland.** I come from hardware and embedded systems, and I like building robots end to end: sensors, circuits, firmware, and ROS on top.
 
-🔭 Open to **robotics thesis and internship** opportunities in Finland.
+🔭 Open to **robotics thesis and internship** opportunities in Finland Or Europe.
 
 #### 🤖 Featured projects
 
