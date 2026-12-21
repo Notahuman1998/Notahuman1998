@@ -13,6 +13,11 @@ I'm looking for a robotics thesis or internship in Finland or elsewhere in Europ
 | [Smart insole](https://github.com/Notahuman1998/Insole_BLE) | 8 pressure sensors, ADC noise analysis and calibration, live dashboard | ESP32 · FSR · WebSocket |
 | [SmartHike watch](https://github.com/Notahuman1998/ESD2026) | Smartwatch for hikers: steps, GPS, data over MQTT to a Raspberry Pi | ESP32 · GPS · MQTT |
 
+Other work in 2026 (no public code):
+
+- Research assistant in the ADMIRE project, building logic gates into textiles together with people from textiles, materials science and electronics.
+- In Aalto's PDP course, my team worked with an industry partner on a hearing device for people in noisy jobs, like firefighters and police officers.
+
 Right now I'm moving Coconut to ROS 2, with micro-ROS on the ESP32 and the robot model in RViz.
 
 #### Tools
