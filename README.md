@@ -9,7 +9,7 @@ I'm looking for a robotics thesis or internship in Finland or elsewhere in Europ
 | Project | What it is | Built with |
 |---|---|---|
 | [Coconut quadruped](https://github.com/Notahuman1998/coconut-quadruped) | 8-DOF walking robot with OLED emotions, a web studio and gamepad control | ESP32-S3 · C++ · PlatformIO |
-| [Semantic navigation on a Stretch robot](https://github.com/Notahuman1998/semantic-nav-scene-graph) | Team project. My part: telling the robot "go to the fridge" with an LLM and a 3D scene graph, plus the mapping, localization and move_base setup | ROS · Python · Docker · Ollama |
+| [Semantic navigation on a Stretch robot](https://github.com/Notahuman1998/semantic-nav-scene-graph) | Team project. My part: telling the robot "go to the fridge" with an LLM and a 3D scene graph, plus the mapping | ROS · Python · Docker · Ollama |
 | [Smart insole](https://github.com/Notahuman1998/Insole_BLE) | 8 pressure sensors, ADC noise analysis and calibration, live dashboard | ESP32 · FSR · WebSocket |
 | [SmartHike watch](https://github.com/Notahuman1998/ESD2026) | Smartwatch for hikers: steps, GPS, data over MQTT to a Raspberry Pi | ESP32 · GPS · MQTT |
 
